@@ -1,6 +1,6 @@
 """Session time zones are pinned, so results do not depend on the machine.
 
-N-12 (fixed in 1bcab6c): Silver parsed the naive source times in the machine's
+N-12 (fixed in 2181fa8): Silver parsed the naive source times in the machine's
 zone and Gold derived dates in it; on a UTC machine every stored time moved by
 5:30. Silver and Gold now use SOURCE_TIMEZONE (default Asia/Kolkata), every
 other job UTC. Run this file under TZ=UTC and TZ=Asia/Kolkata: it must pass both.

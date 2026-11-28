@@ -1,6 +1,6 @@
 """The data generator is deterministic, incremental and atomic.
 
-Fixed in e2d35c1: a batch is reproduced byte for byte from its BATCH_DATE, a
+Fixed in c1f7c73: a batch is reproduced byte for byte from its BATCH_DATE, a
 batch folder only ever appears complete (written to a temporary folder, then
 renamed), and dates before the anchor batch are refused.
 

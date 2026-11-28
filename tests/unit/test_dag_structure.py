@@ -2,8 +2,8 @@
 
 Airflow is replaced by small stand-ins, so the real DAG file runs and every
 BashOperator and >> dependency is recorded.
-Fixed in 044b433: PROJECT_ROOT came from a hardcoded local path.
-Fixed in f2cdde7: every task gets one BATCH_DATE per run through DEFAULT_ENV.
+Fixed in 0c6f1d2: PROJECT_ROOT came from a hardcoded local path.
+Fixed in d884f13: every task gets one BATCH_DATE per run through DEFAULT_ENV.
 """
 from __future__ import annotations
 
