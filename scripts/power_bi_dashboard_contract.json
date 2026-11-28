@@ -3,7 +3,7 @@
   "route_a": {
     "directory": "exports/power_bi",
     "written_by": "scripts/export_power_bi_marts.py",
-    "published_from": "the files of commit d1b32c3",
+    "published_from": "the files of commit 4370db8",
     "files": {
       "revenue_daily.csv": [
         "revenue_date",

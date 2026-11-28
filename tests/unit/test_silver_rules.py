@@ -1,8 +1,8 @@
 """Silver validity rules.
 
-FINDING-03 (fixed in 1831e6b): a rule that evaluates to NULL put a row in neither
+FINDING-03 (fixed in cb5255e): a rule that evaluates to NULL put a row in neither
 Silver nor quarantine, so the row vanished.
-N-13 (fixed in 62b273d): 'NaN'-like text stayed as text, and NaN / Infinity
+N-13 (fixed in ab071e3): 'NaN'-like text stayed as text, and NaN / Infinity
 passed every "<= 0" rule; non-rule doubles could carry NaN into averages.
 p2-data-v2: an order item whose line_amount is not quantity x discounted_price
 (the generator's dirty line_amount = 1) passed Silver and reached Gold.
