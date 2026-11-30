@@ -695,6 +695,8 @@ docker run -d --name airflow_postgres \
   -e POSTGRES_PASSWORD="$AIRFLOW_PG_PASSWORD" postgres:16.14
 ```
 
+After the first run the container exists; in later sessions start it with `docker start airflow_postgres`.
+
 **Environment file.** Create `scripts/airflow_local_env.sh`; it is git-ignored. Replace each `<SECRET>` with `openssl rand -hex 16` for the password and `openssl rand -hex 32` for the two keys.
 
 ```bash
